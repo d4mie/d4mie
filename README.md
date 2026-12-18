@@ -1,7 +1,7 @@
 <h1 align="center">Damilola Ogunnaike</h1>
 
 <p align="center">
-  <b>Full-Stack &amp; AI-Native Software Engineer</b><br/>
+  <b>Full-Stack Software Engineer</b><br/>
   Lagos, Nigeria (UTC+1) · Open to full-time and contract remote roles
 </p>
 
@@ -14,7 +14,7 @@
 
 ---
 
-I build and ship production web and mobile apps, and I build daily with AI coding agents, **Cursor** and **Claude Code**. I've worked as a freelance, contract and independent software engineer since 2016.
+I build and ship production web and mobile apps. I've worked as a freelance, contract and independent software engineer since 2016.
 
 ### Stack
 
@@ -24,7 +24,6 @@ I build and ship production web and mobile apps, and I build daily with AI codin
 | Web | React, Next.js, Tailwind CSS, Node.js |
 | Mobile | Capacitor, React Native / Expo |
 | Data | PostgreSQL, Supabase |
-| AI workflow | Cursor, Claude Code |
 
 ### Selected work
 
